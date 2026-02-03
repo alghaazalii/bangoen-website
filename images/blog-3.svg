@@ -1,0 +1,274 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400">
+  <defs>
+    <linearGradient id="darkRoom" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#2a2520"/>
+      <stop offset="40%" style="stop-color:#352f28"/>
+      <stop offset="100%" style="stop-color:#201a15"/>
+    </linearGradient>
+    <linearGradient id="ceilingGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a1510"/>
+      <stop offset="100%" style="stop-color:#252018"/>
+    </linearGradient>
+    <linearGradient id="floorGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#3a3528"/>
+      <stop offset="100%" style="stop-color:#2a2518"/>
+    </linearGradient>
+    <radialGradient id="spotLight1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#fff8e0;stop-opacity:0.95"/>
+      <stop offset="40%" style="stop-color:#ffe8c0;stop-opacity:0.5"/>
+      <stop offset="100%" style="stop-color:#ffdd90;stop-opacity:0"/>
+    </radialGradient>
+    <radialGradient id="spotLight2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#fff5d0;stop-opacity:0.8"/>
+      <stop offset="50%" style="stop-color:#ffe0a0;stop-opacity:0.3"/>
+      <stop offset="100%" style="stop-color:#ffd080;stop-opacity:0"/>
+    </radialGradient>
+    <linearGradient id="scaffoldMetal" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#6a6560"/>
+      <stop offset="50%" style="stop-color:#7a7570"/>
+      <stop offset="100%" style="stop-color:#6a6560"/>
+    </linearGradient>
+  </defs>
+
+  <!-- DARK BACKGROUND (large commercial space) -->
+  <rect width="600" height="400" fill="url(#darkRoom)"/>
+
+  <!-- CEILING -->
+  <rect y="0" width="600" height="50" fill="url(#ceilingGrad)"/>
+
+  <!-- CEILING STRUCTURE / BEAMS -->
+  <g opacity="0.6">
+    <rect x="0" y="45" width="600" height="6" fill="#252018"/>
+    <rect x="80" y="20" width="6" height="30" fill="#302820"/>
+    <rect x="200" y="15" width="6" height="35" fill="#302820"/>
+    <rect x="350" y="18" width="6" height="32" fill="#302820"/>
+    <rect x="500" y="20" width="6" height="30" fill="#302820"/>
+  </g>
+
+  <!-- SPOTLIGHTS on ceiling -->
+  <g>
+    <!-- Spotlight 1 (left) -->
+    <circle cx="120" cy="48" r="8" fill="#c8c0b0"/>
+    <circle cx="120" cy="48" r="5" fill="#fff8e0"/>
+    <!-- Light cone -->
+    <polygon points="120,56 60,200 180,200" fill="#fff8e0" opacity="0.06"/>
+
+    <!-- Spotlight 2 (center) -->
+    <circle cx="300" cy="48" r="8" fill="#c8c0b0"/>
+    <circle cx="300" cy="48" r="5" fill="#fff8e0"/>
+    <!-- Light cone -->
+    <polygon points="300,56 240,250 360,250" fill="#fff8e0" opacity="0.07"/>
+
+    <!-- Spotlight 3 (right) -->
+    <circle cx="480" cy="48" r="8" fill="#c8c0b0"/>
+    <circle cx="480" cy="48" r="5" fill="#fff5d0"/>
+    <!-- Light cone -->
+    <polygon points="480,56 430,180 530,180" fill="#fff5d0" opacity="0.05"/>
+  </g>
+
+  <!-- LIGHT GLOW EFFECTS -->
+  <ellipse cx="120" cy="160" rx="80" ry="60" fill="url(#spotLight1)" opacity="0.3"/>
+  <ellipse cx="300" cy="200" rx="90" ry="70" fill="url(#spotLight1)" opacity="0.25"/>
+  <ellipse cx="480" cy="150" rx="70" ry="55" fill="url(#spotLight2)" opacity="0.2"/>
+
+  <!-- FLOOR -->
+  <rect y="320" width="600" height="80" fill="url(#floorGrad)"/>
+  <g opacity="0.15">
+    <line x1="0" y1="320" x2="600" y2="320" stroke="#000" stroke-width="2"/>
+    <line x1="0" y1="345" x2="600" y2="345" stroke="#000" stroke-width="0.8"/>
+    <line x1="0" y1="370" x2="600" y2="370" stroke="#000" stroke-width="0.8"/>
+  </g>
+
+  <!-- ===== SCAFFOLDING (RIGHT SIDE - tall) ===== -->
+  <g>
+    <!-- Main vertical poles -->
+    <rect x="470" y="50" width="7" height="280" fill="url(#scaffoldMetal)"/>
+    <rect x="540" y="50" width="7" height="280" fill="url(#scaffoldMetal)"/>
+    <rect x="580" y="50" width="7" height="280" fill="url(#scaffoldMetal)"/>
+
+    <!-- Horizontal platforms -->
+    <rect x="468" y="100" width="120" height="8" fill="#5a5548"/>
+    <rect x="468" y="170" width="120" height="8" fill="#5a5548"/>
+    <rect x="468" y="240" width="120" height="8" fill="#5a5548"/>
+
+    <!-- Diagonal braces -->
+    <line x1="470" y1="100" x2="540" y2="170" stroke="#6a6560" stroke-width="4"/>
+    <line x1="540" y1="100" x2="470" y2="170" stroke="#6a6560" stroke-width="3" opacity="0.6"/>
+    <line x1="470" y1="170" x2="540" y2="240" stroke="#6a6560" stroke-width="4"/>
+    <line x1="540" y1="170" x2="470" y2="240" stroke="#6a6560" stroke-width="3" opacity="0.6"/>
+
+    <!-- Railings -->
+    <rect x="468" y="85" width="120" height="3" fill="#7a7570"/>
+    <rect x="468" y="155" width="120" height="3" fill="#7a7570"/>
+    <rect x="468" y="225" width="120" height="3" fill="#7a7570"/>
+  </g>
+
+  <!-- ===== SCAFFOLDING (LEFT - smaller) ===== -->
+  <g opacity="0.7">
+    <rect x="20" y="80" width="6" height="250" fill="url(#scaffoldMetal)"/>
+    <rect x="75" y="80" width="6" height="250" fill="url(#scaffoldMetal)"/>
+    <!-- Platform -->
+    <rect x="18" y="150" width="65" height="7" fill="#5a5548"/>
+    <rect x="18" y="220" width="65" height="7" fill="#5a5548"/>
+    <!-- Braces -->
+    <line x1="20" y1="150" x2="75" y2="220" stroke="#6a6560" stroke-width="3"/>
+  </g>
+
+  <!-- WOODEN LADDER (leaning against wall, right) -->
+  <g transform="rotate(8, 450, 350)">
+    <rect x="440" y="100" width="5" height="220" fill="#6b5a3e"/>
+    <rect x="470" y="100" width="5" height="220" fill="#6b5a3e"/>
+    <rect x="440" y="130" width="35" height="4" fill="#7a6a4a"/>
+    <rect x="440" y="160" width="35" height="4" fill="#7a6a4a"/>
+    <rect x="440" y="190" width="35" height="4" fill="#7a6a4a"/>
+    <rect x="440" y="220" width="35" height="4" fill="#7a6a4a"/>
+    <rect x="440" y="250" width="35" height="4" fill="#7a6a4a"/>
+    <rect x="440" y="280" width="35" height="4" fill="#7a6a4a"/>
+  </g>
+
+  <!-- PAINT CANS & SUPPLIES on floor -->
+  <g>
+    <!-- Large paint bucket -->
+    <rect x="130" y="295" width="45" height="30" fill="#4a4538" rx="3"/>
+    <rect x="128" y="292" width="49" height="7" fill="#5a5548" rx="3"/>
+    <ellipse cx="152" cy="293" rx="24" ry="5" fill="#3a3528"/>
+    <!-- Paint inside -->
+    <ellipse cx="152" cy="294" rx="20" ry="3" fill="#d4c5a8" opacity="0.7"/>
+    <!-- Handle -->
+    <path d="M133,292 Q152,282 171,292" fill="none" stroke="#6a6560" stroke-width="3"/>
+
+    <!-- Medium bucket -->
+    <rect x="190" y="300" width="35" height="25" fill="#4a4538" rx="2"/>
+    <rect x="188" y="297" width="39" height="6" fill="#5a5548" rx="2"/>
+    <ellipse cx="207" cy="298" rx="19" ry="4" fill="#3a3528"/>
+    <ellipse cx="207" cy="299" rx="16" ry="3" fill="#b8a888" opacity="0.6"/>
+
+    <!-- Small bucket -->
+    <rect x="240" y="305" width="28" height="20" fill="#4a4538" rx="2"/>
+    <rect x="238" y="303" width="32" height="5" fill="#5a5548" rx="2"/>
+
+    <!-- Paint tray -->
+    <rect x="280" y="310" width="50" height="12" fill="#5a5548" rx="3"/>
+    <rect x="283" y="308" width="44" height="8" fill="#6a6560" rx="2"/>
+  </g>
+
+  <!-- PAINT ROLLER & BRUSHES -->
+  <g>
+    <rect x="350" y="318" width="60" height="4" fill="#6a6560" rx="2"/>
+    <rect x="350" y="315" width="22" height="7" fill="#c8b898" rx="3"/>
+    <!-- Brush -->
+    <rect x="420" y="310" width="4" height="15" fill="#8a7a60"/>
+    <rect x="418" y="305" width="8" height="8" fill="#c8b898" rx="1"/>
+  </g>
+
+  <!-- ===== WORKER 1 (on scaffolding, painting high - right) ===== -->
+  <g>
+    <!-- Person on scaffold at height 170 -->
+    <!-- Legs -->
+    <rect x="505" y="228" width="14" height="38" fill="#3a5a7a" rx="3"/>
+    <rect x="522" y="228" width="14" height="38" fill="#3a5a7a" rx="3"/>
+    <!-- Shoes -->
+    <rect x="503" y="263" width="18" height="6" fill="#2a2018" rx="2"/>
+    <rect x="520" y="263" width="18" height="6" fill="#2a2018" rx="2"/>
+    <!-- Torso (orange vest) -->
+    <rect x="500" y="192" width="42" height="40" fill="#d4a040" rx="4"/>
+    <!-- Arms -->
+    <rect x="495" y="198" width="12" height="30" fill="#d4a040" rx="3" transform="rotate(-15, 501, 213)"/>
+    <!-- Right arm (holding brush up) -->
+    <rect x="537" y="180" width="12" height="35" fill="#d4a040" rx="3" transform="rotate(20, 543, 197)"/>
+    <!-- Head -->
+    <circle cx="521" cy="183" r="12" fill="#b89060"/>
+    <!-- Hard hat (yellow) -->
+    <ellipse cx="521" cy="175" rx="14" ry="5" fill="#ffdd44"/>
+    <rect x="507" y="172" width="28" height="6" fill="#ffdd44" rx="3"/>
+    <!-- Paint brush in hand -->
+    <rect x="548" y="158" width="4" height="30" fill="#8a7a60"/>
+    <rect x="546" y="153" width="8" height="8" fill="#c8b898"/>
+  </g>
+
+  <!-- ===== WORKER 2 (on ground, painting wall - center) ===== -->
+  <g>
+    <!-- Shadow -->
+    <ellipse cx="300" cy="328" rx="25" ry="5" fill="#000" opacity="0.2"/>
+    <!-- Legs -->
+    <rect x="282" y="275" width="15" height="48" fill="#2a4a5a" rx="3"/>
+    <rect x="302" y="275" width="15" height="48" fill="#2a4a5a" rx="3"/>
+    <!-- Shoes -->
+    <rect x="280" y="320" width="19" height="7" fill="#2a2018" rx="2"/>
+    <rect x="300" y="320" width="19" height="7" fill="#2a2018" rx="2"/>
+    <!-- Torso -->
+    <rect x="277" y="232" width="46" height="47" fill="#5a5a5a" rx="4"/>
+    <!-- Arms (painting wall, extended forward) -->
+    <rect x="270" y="238" width="14" height="32" fill="#5a5a5a" rx="3" transform="rotate(-30, 277, 254)"/>
+    <rect x="318" y="235" width="14" height="35" fill="#5a5a5a" rx="3" transform="rotate(5, 325, 252)"/>
+    <!-- Head -->
+    <circle cx="300" cy="222" r="13" fill="#c8a070"/>
+    <!-- Cap -->
+    <ellipse cx="300" cy="214" rx="14" ry="5" fill="#e8d0b0"/>
+    <rect x="286" y="211" width="28" height="6" fill="#e8d0b0" rx="3"/>
+    <!-- Paint roller in hand (extended to wall) -->
+    <rect x="250" y="250" width="28" height="8" fill="#c8b898" rx="3"/>
+    <rect x="245" y="248" width="10" height="12" fill="#d4c5a8" rx="2"/>
+  </g>
+
+  <!-- ===== WORKER 3 (kneeling, mixing/preparing - left) ===== -->
+  <g>
+    <!-- Shadow -->
+    <ellipse cx="100" cy="328" rx="22" ry="5" fill="#000" opacity="0.18"/>
+    <!-- Legs (kneeling) -->
+    <rect x="82" y="280" width="15" height="40" fill="#3a3a4a" rx="3"/>
+    <rect x="108" y="280" width="15" height="40" fill="#3a3a4a" rx="3"/>
+    <!-- Shoes -->
+    <rect x="80" y="316" width="19" height="7" fill="#2a2018" rx="2"/>
+    <rect x="106" y="316" width="19" height="7" fill="#2a2018" rx="2"/>
+    <!-- Torso -->
+    <rect x="77" y="238" width="50" height="46" fill="#7a7a7a" rx="4"/>
+    <!-- Arms (bent, working with paint) -->
+    <rect x="70" y="245" width="14" height="28" fill="#7a7a7a" rx="3" transform="rotate(15, 77, 259)"/>
+    <rect x="122" y="243" width="14" height="30" fill="#7a7a7a" rx="3" transform="rotate(-10, 129, 258)"/>
+    <!-- Head -->
+    <circle cx="102" cy="228" r="12" fill="#b08858"/>
+    <!-- Hair -->
+    <ellipse cx="102" cy="220" rx="12" ry="5" fill="#1a1a1a"/>
+    <!-- Cap -->
+    <rect x="90" y="217" width="24" height="6" fill="#5a7a9a" rx="3"/>
+    <!-- Stirring stick -->
+    <rect x="115" y="265" width="3" height="40" fill="#8a7a60" transform="rotate(-5, 116, 285)"/>
+  </g>
+
+  <!-- ===== WORKER 4 (standing far right, carrying supplies) ===== -->
+  <g opacity="0.85">
+    <!-- Legs -->
+    <rect x="555" y="245" width="14" height="75" fill="#4a5a6a" rx="3"/>
+    <rect x="572" y="245" width="14" height="75" fill="#4a5a6a" rx="3"/>
+    <!-- Shoes -->
+    <rect x="553" y="317" width="18" height="6" fill="#2a2018" rx="2"/>
+    <rect x="570" y="317" width="18" height="6" fill="#2a2018" rx="2"/>
+    <!-- Torso -->
+    <rect x="550" y="200" width="45" height="48" fill="#c8a0a0" rx="4"/>
+    <!-- Arms (carrying box) -->
+    <rect x="543" y="208" width="14" height="32" fill="#c8a0a0" rx="3"/>
+    <rect x="588" y="208" width="14" height="32" fill="#c8a0a0" rx="3"/>
+    <!-- Box being carried -->
+    <rect x="542" y="238" width="62" height="28" fill="#6b5a3e" rx="2"/>
+    <!-- Head -->
+    <circle cx="572" cy="190" r="12" fill="#a88860"/>
+    <!-- Hard hat (white) -->
+    <ellipse cx="572" cy="182" rx="15" ry="5" fill="#e8e0d8"/>
+    <rect x="557" y="179" width="30" height="6" fill="#e8e0d8" rx="3"/>
+  </g>
+
+  <!-- AMBIENT DUST PARTICLES -->
+  <g opacity="0.3">
+    <circle cx="150" cy="120" r="1.5" fill="#fff"/>
+    <circle cx="250" cy="150" r="1" fill="#fff"/>
+    <circle cx="350" cy="100" r="1.5" fill="#fff"/>
+    <circle cx="450" cy="130" r="1" fill="#fff"/>
+    <circle cx="180" cy="200" r="1" fill="#fff"/>
+    <circle cx="320" cy="180" r="1.5" fill="#fff"/>
+    <circle cx="500" cy="160" r="1" fill="#fff"/>
+    <circle cx="100" cy="180" r="1" fill="#fff"/>
+    <circle cx="400" cy="220" r="1" fill="#fff"/>
+    <circle cx="550" cy="200" r="1.5" fill="#fff"/>
+  </g>
+</svg>

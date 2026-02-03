@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 450" width="1920" height="450">
+  <defs>
+    <linearGradient id="skyWall" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#8a9aaa"/>
+      <stop offset="30%" style="stop-color:#a0b0b8"/>
+      <stop offset="60%" style="stop-color:#9aa8b0"/>
+      <stop offset="100%" style="stop-color:#7a8898"/>
+    </linearGradient>
+    <linearGradient id="goldAccent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#d4a84c"/>
+      <stop offset="50%" style="stop-color:#c9a040"/>
+      <stop offset="100%" style="stop-color:#b89038"/>
+    </linearGradient>
+    <linearGradient id="mirrorGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#d8d0c8"/>
+      <stop offset="40%" style="stop-color:#e8e2dc"/>
+      <stop offset="70%" style="stop-color:#c8c0b8"/>
+      <stop offset="100%" style="stop-color:#b8b0a8"/>
+    </linearGradient>
+    <radialGradient id="mirrorReflection" cx="40%" cy="40%" r="60%">
+      <stop offset="0%" style="stop-color:#f0ece8;stop-opacity:0.8"/>
+      <stop offset="50%" style="stop-color:#d8d2cc;stop-opacity:0.5"/>
+      <stop offset="100%" style="stop-color:#b0a8a0;stop-opacity:0.3"/>
+    </radialGradient>
+    <linearGradient id="darkOverlay" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:rgba(20,15,10,0.55)"/>
+      <stop offset="100%" style="stop-color:rgba(15,10,5,0.70)"/>
+    </linearGradient>
+    <filter id="cloudBlur"><feGaussianBlur stdDeviation="12"/></filter>
+    <filter id="softBlur"><feGaussianBlur stdDeviation="3"/></filter>
+    <radialGradient id="lampGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#fff8e0;stop-opacity:0.9"/>
+      <stop offset="60%" style="stop-color:#fff0c0;stop-opacity:0.3"/>
+      <stop offset="100%" style="stop-color:#ffe890;stop-opacity:0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- BACKGROUND WALL -->
+  <rect width="1920" height="450" fill="url(#skyWall)"/>
+
+  <!-- CLOUD WALLPAPER EFFECT -->
+  <g filter="url(#cloudBlur)" opacity="0.5">
+    <!-- Large clouds -->
+    <ellipse cx="200" cy="120" rx="180" ry="70" fill="#fff" opacity="0.6"/>
+    <ellipse cx="350" cy="100" rx="140" ry="55" fill="#fff" opacity="0.5"/>
+    <ellipse cx="150" cy="140" rx="120" ry="45" fill="#fff" opacity="0.4"/>
+
+    <ellipse cx="600" cy="200" rx="160" ry="60" fill="#fff" opacity="0.45"/>
+    <ellipse cx="720" cy="180" rx="120" ry="50" fill="#fff" opacity="0.35"/>
+
+    <ellipse cx="1000" cy="100" rx="170" ry="65" fill="#fff" opacity="0.5"/>
+    <ellipse cx="1130" cy="120" rx="130" ry="48" fill="#fff" opacity="0.4"/>
+    <ellipse cx="920" cy="130" rx="110" ry="42" fill="#fff" opacity="0.3"/>
+
+    <ellipse cx="1400" cy="180" rx="150" ry="58" fill="#fff" opacity="0.45"/>
+    <ellipse cx="1530" cy="160" rx="120" ry="45" fill="#fff" opacity="0.35"/>
+
+    <ellipse cx="1750" cy="100" rx="160" ry="60" fill="#fff" opacity="0.5"/>
+    <ellipse cx="1870" cy="130" rx="100" ry="40" fill="#fff" opacity="0.35"/>
+
+    <!-- Smaller cloud puffs -->
+    <ellipse cx="480" cy="300" rx="100" ry="38" fill="#fff" opacity="0.3"/>
+    <ellipse cx="850" cy="320" rx="90" ry="35" fill="#fff" opacity="0.25"/>
+    <ellipse cx="1250" cy="280" rx="110" ry="40" fill="#fff" opacity="0.3"/>
+    <ellipse cx="1650" cy="310" rx="95" ry="36" fill="#fff" opacity="0.25"/>
+  </g>
+
+  <!-- GOLD SWIRL ACCENTS (decorative wallpaper) -->
+  <g opacity="0.18" filter="url(#softBlur)">
+    <path d="M100,50 Q150,30 200,60 T300,40 T400,65" fill="none" stroke="#c9a84c" stroke-width="2"/>
+    <path d="M500,150 Q560,130 620,160 T720,140 T820,165" fill="none" stroke="#c9a84c" stroke-width="1.5"/>
+    <path d="M1100,80 Q1160,60 1220,90 T1320,70 T1420,95" fill="none" stroke="#c9a84c" stroke-width="2"/>
+    <path d="M1500,200 Q1560,180 1620,210 T1720,190 T1820,215" fill="none" stroke="#c9a84c" stroke-width="1.5"/>
+    <path d="M300,350 Q360,330 420,360 T520,340 T620,365" fill="none" stroke="#c9a84c" stroke-width="1.5"/>
+    <path d="M1200,350 Q1260,330 1320,360 T1420,340 T1520,365" fill="none" stroke="#c9a84c" stroke-width="1.5"/>
+  </g>
+
+  <!-- FLOOR -->
+  <rect y="380" width="1920" height="70" fill="#6b5d45"/>
+  <g opacity="0.12">
+    <line x1="0" y1="395" x2="1920" y2="395" stroke="#000" stroke-width="0.8"/>
+    <line x1="0" y1="410" x2="1920" y2="410" stroke="#000" stroke-width="0.8"/>
+    <line x1="0" y1="425" x2="1920" y2="425" stroke="#000" stroke-width="0.8"/>
+    <line x1="0" y1="440" x2="1920" y2="440" stroke="#000" stroke-width="0.8"/>
+  </g>
+
+  <!-- === LEFT LAMP === -->
+  <g>
+    <!-- Table -->
+    <ellipse cx="180" cy="378" rx="55" ry="10" fill="#5a4a35"/>
+    <rect x="162" y="330" width="36" height="50" fill="#6b5a42"/>
+    <!-- Lamp base -->
+    <ellipse cx="180" cy="332" rx="20" ry="5" fill="#d4c5a8"/>
+    <!-- Lamp pole -->
+    <rect x="176" y="280" width="8" height="52" fill="#8a7a60"/>
+    <!-- Lamp shade -->
+    <polygon points="155,278 205,278 200,255 160,255" fill="#e8ddd0"/>
+    <polygon points="157,278 203,278 199,257 161,257" fill="#f0e8d8"/>
+    <!-- Glow -->
+    <ellipse cx="180" cy="268" rx="35" ry="18" fill="url(#lampGlow)" opacity="0.5"/>
+  </g>
+
+  <!-- === RIGHT LAMP === -->
+  <g>
+    <!-- Table -->
+    <ellipse cx="1740" cy="378" rx="55" ry="10" fill="#5a4a35"/>
+    <rect x="1722" y="330" width="36" height="50" fill="#6b5a42"/>
+    <!-- Lamp base -->
+    <ellipse cx="1740" cy="332" rx="20" ry="5" fill="#d4c5a8"/>
+    <!-- Lamp pole -->
+    <rect x="1736" y="280" width="8" height="52" fill="#8a7a60"/>
+    <!-- Lamp shade -->
+    <polygon points="1715,278 1765,278 1760,255 1720,255" fill="#e8ddd0"/>
+    <polygon points="1717,278 1763,278 1759,257 1721,257" fill="#f0e8d8"/>
+    <!-- Glow -->
+    <ellipse cx="1740" cy="268" rx="35" ry="18" fill="url(#lampGlow)" opacity="0.5"/>
+  </g>
+
+  <!-- === CENTER MIRROR (Oval Gold Frame) === -->
+  <g>
+    <!-- Mirror outer gold frame -->
+    <ellipse cx="960" cy="210" rx="105" ry="140" fill="url(#goldAccent)"/>
+    <!-- Frame inner detail -->
+    <ellipse cx="960" cy="210" rx="100" ry="135" fill="#b89038"/>
+    <!-- Frame ornate border -->
+    <ellipse cx="960" cy="210" rx="96" ry="131" fill="url(#goldAccent)"/>
+    <!-- Mirror glass -->
+    <ellipse cx="960" cy="210" rx="88" ry="123" fill="url(#mirrorGrad)"/>
+    <!-- Mirror reflection -->
+    <ellipse cx="960" cy="210" rx="88" ry="123" fill="url(#mirrorReflection)"/>
+    <!-- Mirror highlight/shine -->
+    <ellipse cx="935" cy="170" rx="25" ry="40" fill="#fff" opacity="0.12"/>
+    <!-- Frame top ornament -->
+    <ellipse cx="960" cy="75" rx="12" ry="15" fill="url(#goldAccent)"/>
+    <ellipse cx="960" cy="72" rx="8" ry="10" fill="#d4a84c"/>
+    <!-- Frame connector -->
+    <rect x="958" y="75" width="4" height="3" fill="url(#goldAccent)"/>
+    <!-- Frame bottom ornament -->
+    <ellipse cx="960" cy="348" rx="10" ry="12" fill="url(#goldAccent)"/>
+  </g>
+
+  <!-- DARK OVERLAY -->
+  <rect width="1920" height="450" fill="url(#darkOverlay)"/>
+</svg>

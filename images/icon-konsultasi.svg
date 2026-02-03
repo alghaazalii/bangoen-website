@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <defs>
+    <linearGradient id="headsetGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#333"/>
+      <stop offset="100%" style="stop-color:#555"/>
+    </linearGradient>
+    <linearGradient id="speechBubble" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#e83030"/>
+      <stop offset="100%" style="stop-color:#c02020"/>
+    </linearGradient>
+  </defs>
+
+  <!-- SPEECH BUBBLE (top right) -->
+  <g>
+    <rect x="55" y="5" width="38" height="28" fill="url(#speechBubble)" rx="8"/>
+    <!-- Bubble tail -->
+    <polygon points="60,30 55,42 68,32" fill="url(#speechBubble)"/>
+    <!-- Question mark in bubble -->
+    <text x="74" y="27" font-family="Arial Black, sans-serif" font-size="20" font-weight="900" fill="#fff" text-anchor="middle">?</text>
+  </g>
+
+  <!-- PERSON / HEAD -->
+  <g>
+    <!-- Head circle -->
+    <circle cx="42" cy="42" r="14" fill="#c8a878"/>
+    <!-- Hair -->
+    <ellipse cx="42" cy="32" rx="14" ry="7" fill="#2a2a2a"/>
+    <!-- Shoulders / body -->
+    <ellipse cx="42" cy="72" rx="22" ry="14" fill="#c8a878"/>
+  </g>
+
+  <!-- HEADSET -->
+  <g>
+    <!-- Headband -->
+    <path d="M28,38 Q42,24 56,38" fill="none" stroke="url(#headsetGrad)" stroke-width="5" stroke-linecap="round"/>
+    <!-- Left ear cup -->
+    <rect x="24" y="36" width="10" height="16" fill="url(#headsetGrad)" rx="4"/>
+    <!-- Right ear cup -->
+    <rect x="54" y="36" width="10" height="16" fill="url(#headsetGrad)" rx="4"/>
+    <!-- Mic boom (from left cup) -->
+    <path d="M28,48 Q22,55 25,62" fill="none" stroke="#555" stroke-width="3" stroke-linecap="round"/>
+    <!-- Mic tip -->
+    <circle cx="25" cy="63" r="3" fill="#e83030"/>
+  </g>
+
+  <!-- CIRCULAR ARROW (around person - indicating support/service) -->
+  <g opacity="0.2">
+    <circle cx="42" cy="55" r="34" fill="none" stroke="#333" stroke-width="2" stroke-dasharray="8,4"/>
+  </g>
+</svg>

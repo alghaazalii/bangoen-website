@@ -1,0 +1,191 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400">
+  <defs>
+    <linearGradient id="wallTex" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#c8b898"/>
+      <stop offset="50%" style="stop-color:#b8a888"/>
+      <stop offset="100%" style="stop-color:#a89878"/>
+    </linearGradient>
+    <linearGradient id="woodGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#6b5a3e"/>
+      <stop offset="30%" style="stop-color:#7a6a4a"/>
+      <stop offset="60%" style="stop-color:#6b5a3e"/>
+      <stop offset="100%" style="stop-color:#5a4a30"/>
+    </linearGradient>
+    <linearGradient id="floorGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#8a7a58"/>
+      <stop offset="100%" style="stop-color:#6b5a3e"/>
+    </linearGradient>
+    <radialGradient id="lampGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#fff8d0;stop-opacity:0.9"/>
+      <stop offset="60%" style="stop-color:#ffe8a0;stop-opacity:0.3"/>
+      <stop offset="100%" style="stop-color:#ffdd80;stop-opacity:0"/>
+    </radialGradient>
+    <linearGradient id="chairGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#c8b898"/>
+      <stop offset="100%" style="stop-color:#b0a080"/>
+    </linearGradient>
+  </defs>
+
+  <!-- WALL - textured warm tone -->
+  <rect width="600" height="400" fill="url(#wallTex)"/>
+  <!-- Subtle texture -->
+  <g opacity="0.06">
+    <circle cx="100" cy="80" r="50" fill="#000"/>
+    <circle cx="300" cy="150" r="40" fill="#000"/>
+    <circle cx="500" cy="100" r="45" fill="#000"/>
+    <circle cx="200" cy="250" r="35" fill="#000"/>
+    <circle cx="450" cy="280" r="30" fill="#000"/>
+  </g>
+
+  <!-- FLOOR -->
+  <rect y="310" width="600" height="90" fill="url(#floorGrad)"/>
+  <g opacity="0.15">
+    <line x1="0" y1="325" x2="600" y2="325" stroke="#000" stroke-width="0.8"/>
+    <line x1="0" y1="340" x2="600" y2="340" stroke="#000" stroke-width="0.5"/>
+    <line x1="0" y1="355" x2="600" y2="355" stroke="#000" stroke-width="0.8"/>
+    <line x1="0" y1="370" x2="600" y2="370" stroke="#000" stroke-width="0.5"/>
+    <line x1="0" y1="385" x2="600" y2="385" stroke="#000" stroke-width="0.8"/>
+    <line x1="100" y1="310" x2="100" y2="400" stroke="#000" stroke-width="0.5"/>
+    <line x1="220" y1="310" x2="220" y2="400" stroke="#000" stroke-width="0.5"/>
+    <line x1="350" y1="310" x2="350" y2="400" stroke="#000" stroke-width="0.5"/>
+    <line x1="480" y1="310" x2="480" y2="400" stroke="#000" stroke-width="0.5"/>
+  </g>
+
+  <!-- BASEBOARD -->
+  <rect y="308" width="600" height="6" fill="#5a4a30"/>
+
+  <!-- ===== BOOKSHELF (LEFT) ===== -->
+  <g>
+    <!-- Back panel -->
+    <rect x="10" y="60" width="220" height="260" fill="#5a4a30"/>
+    <!-- Shelves -->
+    <rect x="8" y="60" width="224" height="12" fill="url(#woodGrad)" rx="2"/>
+    <rect x="8" y="115" width="224" height="10" fill="url(#woodGrad)"/>
+    <rect x="8" y="170" width="224" height="10" fill="url(#woodGrad)"/>
+    <rect x="8" y="225" width="224" height="10" fill="url(#woodGrad)"/>
+    <rect x="8" y="278" width="224" height="10" fill="url(#woodGrad)"/>
+    <!-- Side panels -->
+    <rect x="8" y="60" width="12" height="228" fill="url(#woodGrad)"/>
+    <rect x="220" y="60" width="12" height="228" fill="url(#woodGrad)"/>
+
+    <!-- TOP SHELF ITEMS -->
+    <!-- Decorative vase -->
+    <rect x="35" y="78" width="18" height="35" fill="#8a9a9a" rx="3"/>
+    <ellipse cx="44" cy="76" rx="12" ry="4" fill="#7a8a8a"/>
+    <ellipse cx="44" cy="78" rx="9" ry="3" fill="#9aabab"/>
+    <!-- Small plant -->
+    <g fill="#5a7a4a">
+      <ellipse cx="44" cy="72" rx="6" ry="8"/>
+      <ellipse cx="38" cy="75" rx="5" ry="6"/>
+      <ellipse cx="50" cy="74" rx="5" ry="7"/>
+    </g>
+
+    <!-- Books standing up -->
+    <rect x="80" y="75" width="12" height="37" fill="#8B1A1A" rx="1"/>
+    <rect x="94" y="78" width="10" height="34" fill="#2a5a3a" rx="1"/>
+    <rect x="106" y="72" width="14" height="40" fill="#c9a84c" rx="1"/>
+    <rect x="122" y="77" width="11" height="35" fill="#3a3a5a" rx="1"/>
+    <!-- Small decorative sphere -->
+    <circle cx="155" cy="100" r="10" fill="#c9a84c"/>
+    <circle cx="153" cy="98" r="3" fill="#e8d8a0" opacity="0.5"/>
+
+    <!-- SECOND SHELF ITEMS -->
+    <!-- Books laying flat -->
+    <rect x="25" y="108" width="60" height="8" fill="#5a4a6a" rx="1"/>
+    <rect x="25" y="102" width="55" height="8" fill="#8a6a4a" rx="1"/>
+    <!-- Small lamp on shelf -->
+    <rect x="120" y="95" width="20" height="22" fill="#d4c5a8" rx="2"/>
+    <rect x="127" y="80" width="6" height="18" fill="#8a7a60"/>
+    <polygon points="118,78 140,78 137,68 121,68" fill="#e8ddd0"/>
+    <ellipse cx="130" cy="73" rx="12" ry="6" fill="url(#lampGlow)" opacity="0.7"/>
+    <!-- Hanging pendant lights -->
+    <line x1="170" y1="60" x2="170" y2="80" stroke="#c9a84c" stroke-width="2"/>
+    <ellipse cx="170" cy="85" rx="6" ry="8" fill="#c9a84c"/>
+    <ellipse cx="170" cy="85" rx="4" ry="6" fill="#ffe8a0"/>
+
+    <line x1="195" y1="60" x2="195" y2="75" stroke="#c9a84c" stroke-width="2"/>
+    <ellipse cx="195" cy="80" rx="5" ry="7" fill="#c9a84c"/>
+    <ellipse cx="195" cy="80" rx="3" ry="5" fill="#ffe8a0"/>
+
+    <!-- THIRD SHELF -->
+    <!-- More books -->
+    <rect x="20" y="163" width="14" height="48" fill="#4a6a8a" rx="1"/>
+    <rect x="36" y="168" width="12" height="44" fill="#8B1A1A" rx="1"/>
+    <rect x="50" y="161" width="16" height="51" fill="#6a5a3a" rx="1"/>
+    <rect x="68" y="166" width="11" height="46" fill="#2a4a2a" rx="1"/>
+    <!-- Decorative figurine -->
+    <rect x="110" y="185" width="15" height="30" fill="#b8a080" rx="2"/>
+    <circle cx="117" cy="182" r="8" fill="#c8b090"/>
+    <!-- Small frame -->
+    <rect x="150" y="175" width="45" height="35" fill="#6b5a3e" rx="1"/>
+    <rect x="153" y="178" width="39" height="29" fill="#d4c5a8"/>
+
+    <!-- FOURTH SHELF -->
+    <!-- Decorative box -->
+    <rect x="20" y="232" width="50" height="40" fill="#8a7a5a" rx="3"/>
+    <rect x="20" y="230" width="50" height="8" fill="#9a8a6a" rx="3"/>
+    <!-- Books -->
+    <rect x="90" y="230" width="13" height="45" fill="#7a5a3a" rx="1"/>
+    <rect x="105" y="233" width="11" height="42" fill="#5a3a5a" rx="1"/>
+    <rect x="118" y="228" width="15" height="47" fill="#3a5a7a" rx="1"/>
+    <!-- Small decorative ball -->
+    <circle cx="160" cy="265" r="10" fill="#b8a080"/>
+    <circle cx="157" cy="263" r="3" fill="#d4c8a0" opacity="0.5"/>
+  </g>
+
+  <!-- ===== ARMCHAIR (CENTER-RIGHT) ===== -->
+  <g>
+    <!-- Chair base/seat -->
+    <rect x="290" y="250" width="160" height="65" fill="url(#chairGrad)" rx="10"/>
+    <!-- Chair back -->
+    <rect x="285" y="155" width="170" height="105" fill="#bfb098" rx="15"/>
+    <rect x="290" y="160" width="160" height="95" fill="#c8b898" rx="12"/>
+    <!-- Back cushion -->
+    <ellipse cx="370" cy="205" rx="72" ry="38" fill="#d0c0a0"/>
+    <!-- Seat cushion -->
+    <ellipse cx="370" cy="262" rx="72" ry="18" fill="#d0c0a0"/>
+    <!-- Chair arms -->
+    <rect x="285" y="200" width="30" height="60" fill="#bfb098" rx="12"/>
+    <rect x="425" y="200" width="30" height="60" fill="#bfb098" rx="12"/>
+    <!-- Arm tops (rounded) -->
+    <ellipse cx="300" cy="200" rx="15" ry="6" fill="#c8b898"/>
+    <ellipse cx="440" cy="200" rx="15" ry="6" fill="#c8b898"/>
+    <!-- Chair legs -->
+    <rect x="300" y="312" width="12" height="20" fill="#4a3f2e" rx="3"/>
+    <rect x="328" y="312" width="12" height="20" fill="#4a3f2e" rx="3"/>
+    <rect x="390" y="312" width="12" height="20" fill="#4a3f2e" rx="3"/>
+    <rect x="418" y="312" width="12" height="20" fill="#4a3f2e" rx="3"/>
+    <!-- Throw pillow on chair -->
+    <ellipse cx="330" cy="248" rx="25" ry="18" fill="#8B1A1A" transform="rotate(-8, 330, 248)"/>
+    <ellipse cx="330" cy="247" rx="23" ry="16" fill="#a02020" transform="rotate(-8, 330, 247)"/>
+  </g>
+
+  <!-- ===== SMALL TABLE NEXT TO CHAIR ===== -->
+  <g>
+    <ellipse cx="480" cy="298" rx="40" ry="8" fill="#5a4a35"/>
+    <rect x="468" y="250" width="24" height="50" fill="#6b5a42"/>
+    <rect x="464" y="246" width="32" height="6" fill="#5a4a35" rx="2"/>
+    <!-- Book on table -->
+    <rect x="468" y="240" width="30" height="6" fill="#c9a84c" rx="1" transform="rotate(-2, 483, 243)"/>
+    <!-- Cup -->
+    <rect x="500" y="280" width="16" height="18" fill="#e8e0d8" rx="3"/>
+    <ellipse cx="508" cy="280" rx="8" ry="3" fill="#d8d0c8"/>
+    <path d="M516,284 Q524,284 524,290 Q524,296 516,296" fill="none" stroke="#d8d0c8" stroke-width="2"/>
+  </g>
+
+  <!-- ===== PENDANT LIGHTS (hanging from ceiling) ===== -->
+  <g>
+    <line x1="520" y1="0" x2="520" y2="100" stroke="#c9a84c" stroke-width="2"/>
+    <ellipse cx="520" cy="108" rx="12" ry="16" fill="#c9a84c"/>
+    <ellipse cx="520" cy="108" rx="8" ry="11" fill="#ffe8a0"/>
+    <ellipse cx="520" cy="105" rx="10" ry="14" fill="url(#lampGlow)" opacity="0.6"/>
+
+    <line x1="560" y1="0" x2="560" y2="85" stroke="#c9a84c" stroke-width="2"/>
+    <ellipse cx="560" cy="92" rx="10" ry="14" fill="#c9a84c"/>
+    <ellipse cx="560" cy="92" rx="7" ry="10" fill="#ffe8a0"/>
+    <ellipse cx="560" cy="90" rx="9" ry="12" fill="url(#lampGlow)" opacity="0.5"/>
+  </g>
+
+  <!-- SUBTLE WARM LIGHT OVERLAY -->
+  <rect width="600" height="400" fill="#8a7a50" opacity="0.08"/>
+</svg>

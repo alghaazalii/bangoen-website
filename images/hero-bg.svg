@@ -1,0 +1,278 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 600" width="1920" height="600">
+  <defs>
+    <linearGradient id="wallGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#c9b99a"/>
+      <stop offset="40%" style="stop-color:#d4c5a8"/>
+      <stop offset="100%" style="stop-color:#b8a88a"/>
+    </linearGradient>
+    <linearGradient id="floorGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#8a7a60"/>
+      <stop offset="100%" style="stop-color:#6b5d45"/>
+    </linearGradient>
+    <linearGradient id="overlayGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:rgba(0,0,0,0.25)"/>
+      <stop offset="100%" style="stop-color:rgba(0,0,0,0.50)"/>
+    </linearGradient>
+    <linearGradient id="curtainGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#9a8a70"/>
+      <stop offset="50%" style="stop-color:#b8a888"/>
+      <stop offset="100%" style="stop-color:#9a8a70"/>
+    </linearGradient>
+    <linearGradient id="sofaGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#e8ddd0"/>
+      <stop offset="100%" style="stop-color:#d5c8b8"/>
+    </linearGradient>
+    <linearGradient id="chandelier" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#c9a84c"/>
+      <stop offset="100%" style="stop-color:#8a7030"/>
+    </linearGradient>
+    <radialGradient id="lightGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#fff8e0;stop-opacity:0.9"/>
+      <stop offset="60%" style="stop-color:#fff3c0;stop-opacity:0.4"/>
+      <stop offset="100%" style="stop-color:#fff0a0;stop-opacity:0"/>
+    </radialGradient>
+    <filter id="shadow">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#000" flood-opacity="0.3"/>
+    </filter>
+    <filter id="softBlur">
+      <feGaussianBlur stdDeviation="1.5"/>
+    </filter>
+  </defs>
+
+  <!-- BACKGROUND WALL -->
+  <rect width="1920" height="600" fill="url(#wallGrad)"/>
+
+  <!-- WALL TEXTURE - subtle pattern -->
+  <g opacity="0.06">
+    <line x1="0" y1="0" x2="1920" y2="600" stroke="#000" stroke-width="200"/>
+    <line x1="200" y1="0" x2="1920" y2="500" stroke="#fff" stroke-width="100"/>
+    <line x1="0" y1="100" x2="1720" y2="600" stroke="#000" stroke-width="80"/>
+  </g>
+
+  <!-- FLOOR -->
+  <rect y="420" width="1920" height="180" fill="url(#floorGrad)"/>
+  <!-- Floor planks -->
+  <g opacity="0.15">
+    <line x1="0" y1="440" x2="1920" y2="440" stroke="#000" stroke-width="1"/>
+    <line x1="0" y1="460" x2="1920" y2="460" stroke="#000" stroke-width="0.5"/>
+    <line x1="0" y1="480" x2="1920" y2="480" stroke="#000" stroke-width="1"/>
+    <line x1="0" y1="500" x2="1920" y2="500" stroke="#000" stroke-width="0.5"/>
+    <line x1="0" y1="520" x2="1920" y2="520" stroke="#000" stroke-width="1"/>
+    <line x1="0" y1="540" x2="1920" y2="540" stroke="#000" stroke-width="0.5"/>
+    <line x1="0" y1="560" x2="1920" y2="560" stroke="#000" stroke-width="1"/>
+    <!-- Vertical gaps -->
+    <line x1="250" y1="420" x2="250" y2="600" stroke="#000" stroke-width="0.8"/>
+    <line x1="520" y1="420" x2="520" y2="600" stroke="#000" stroke-width="0.8"/>
+    <line x1="780" y1="420" x2="780" y2="600" stroke="#000" stroke-width="0.8"/>
+    <line x1="1040" y1="420" x2="1040" y2="600" stroke="#000" stroke-width="0.8"/>
+    <line x1="1300" y1="420" x2="1300" y2="600" stroke="#000" stroke-width="0.8"/>
+    <line x1="1560" y1="420" x2="1560" y2="600" stroke="#000" stroke-width="0.8"/>
+    <line x1="1800" y1="420" x2="1800" y2="600" stroke="#000" stroke-width="0.8"/>
+  </g>
+
+  <!-- BASEBOARD -->
+  <rect y="418" width="1920" height="8" fill="#5a4d38"/>
+
+  <!-- LEFT CURTAIN -->
+  <rect x="0" y="0" width="280" height="430" fill="url(#curtainGrad)"/>
+  <g opacity="0.2">
+    <ellipse cx="70" cy="215" rx="55" ry="200" fill="#000"/>
+    <ellipse cx="140" cy="215" rx="55" ry="200" fill="#000"/>
+    <ellipse cx="210" cy="215" rx="55" ry="200" fill="#000"/>
+  </g>
+  <!-- Curtain rod -->
+  <rect x="-10" y="8" width="310" height="12" fill="#8a7030" rx="6"/>
+
+  <!-- RIGHT CURTAIN -->
+  <rect x="1640" y="0" width="280" height="430" fill="url(#curtainGrad)"/>
+  <g opacity="0.2">
+    <ellipse cx="1710" cy="215" rx="55" ry="200" fill="#000"/>
+    <ellipse cx="1780" cy="215" rx="55" ry="200" fill="#000"/>
+    <ellipse cx="1850" cy="215" rx="55" ry="200" fill="#000"/>
+  </g>
+  <!-- Curtain rod -->
+  <rect x="1630" y="8" width="310" height="12" fill="#8a7030" rx="6"/>
+
+  <!-- WINDOW (between curtains - light area) -->
+  <rect x="260" y="20" width="1400" height="400" fill="#e8dcc8" opacity="0.3"/>
+
+  <!-- BACK WALL DETAIL - subtle molding -->
+  <rect x="200" y="50" width="1520" height="3" fill="#a8987a" opacity="0.5"/>
+  <rect x="200" y="380" width="1520" height="3" fill="#a8987a" opacity="0.5"/>
+
+  <!-- === LEFT SIDE TABLE & LAMP === -->
+  <!-- Table -->
+  <ellipse cx="280" cy="410" rx="65" ry="12" fill="#5a4a35"/>
+  <rect x="265" y="340" width="30" height="75" fill="#6b5a42"/>
+  <rect x="260" y="335" width="40" height="8" fill="#5a4a35" rx="2"/>
+
+  <!-- Lamp base -->
+  <ellipse cx="280" cy="338" rx="22" ry="6" fill="#d4c5a8"/>
+  <rect x="274" y="280" width="12" height="58" fill="#8a7a60"/>
+  <!-- Lamp shade -->
+  <polygon points="250,275 310,275 300,245 260,245" fill="#e8ddd0"/>
+  <polygon points="252,275 308,275 302,247 258,247" fill="#f0e8d8"/>
+  <!-- Lamp light glow -->
+  <ellipse cx="280" cy="260" rx="40" ry="20" fill="url(#lightGlow)" opacity="0.6"/>
+
+  <!-- === RIGHT SIDE TABLE & LAMP === -->
+  <!-- Table -->
+  <ellipse cx="1640" cy="410" rx="65" ry="12" fill="#5a4a35"/>
+  <rect x="1625" y="340" width="30" height="75" fill="#6b5a42"/>
+  <rect x="1620" y="335" width="40" height="8" fill="#5a4a35" rx="2"/>
+
+  <!-- Lamp base -->
+  <ellipse cx="1640" cy="338" rx="22" ry="6" fill="#d4c5a8"/>
+  <rect x="1634" y="280" width="12" height="58" fill="#8a7a60"/>
+  <!-- Lamp shade -->
+  <polygon points="1610,275 1670,275 1660,245 1620,245" fill="#e8ddd0"/>
+  <polygon points="1612,275 1668,275 1662,247 1618,247" fill="#f0e8d8"/>
+  <!-- Lamp light glow -->
+  <ellipse cx="1640" cy="260" rx="40" ry="20" fill="url(#lightGlow)" opacity="0.6"/>
+
+  <!-- === CHANDELIER === -->
+  <!-- Main chain/rod -->
+  <line x1="960" y1="0" x2="960" y2="80" stroke="url(#chandelier)" stroke-width="5"/>
+  <!-- Center crystal -->
+  <ellipse cx="960" cy="100" rx="18" ry="25" fill="#c9a84c"/>
+  <ellipse cx="960" cy="100" rx="12" ry="18" fill="#e8d88a"/>
+  <!-- Arms -->
+  <g fill="none" stroke="url(#chandelier)" stroke-width="3">
+    <path d="M960,85 Q920,75 900,95"/>
+    <path d="M960,85 Q1000,75 1020,95"/>
+    <path d="M960,85 Q880,80 860,105"/>
+    <path d="M960,85 Q1040,80 1060,105"/>
+    <path d="M960,85 Q850,90 830,120"/>
+    <path d="M960,85 Q1070,90 1090,120"/>
+  </g>
+  <!-- Crystals on arms -->
+  <g fill="#e8d88a">
+    <ellipse cx="900" cy="105" rx="6" ry="10"/>
+    <ellipse cx="1020" cy="105" rx="6" ry="10"/>
+    <ellipse cx="860" cy="115" rx="5" ry="9"/>
+    <ellipse cx="1060" cy="115" rx="5" ry="9"/>
+    <ellipse cx="830" cy="132" rx="5" ry="9"/>
+    <ellipse cx="1090" cy="132" rx="5" ry="9"/>
+  </g>
+  <!-- Crystal highlights -->
+  <g fill="#fff" opacity="0.4">
+    <ellipse cx="898" cy="102" rx="2" ry="4"/>
+    <ellipse cx="1018" cy="102" rx="2" ry="4"/>
+    <ellipse cx="858" cy="112" rx="2" ry="3"/>
+    <ellipse cx="1058" cy="112" rx="2" ry="3"/>
+  </g>
+  <!-- Chandelier glow -->
+  <ellipse cx="960" cy="110" rx="120" ry="60" fill="url(#lightGlow)" opacity="0.5"/>
+
+  <!-- === SOFA (CENTER) === -->
+  <!-- Sofa base/seat -->
+  <rect x="520" y="355" width="880" height="65" fill="url(#sofaGrad)" rx="8"/>
+  <!-- Sofa back -->
+  <rect x="510" y="290" width="900" height="72" fill="#ddd4c5" rx="12"/>
+  <rect x="520" y="295" width="880" height="62" fill="#e8ddd0" rx="10"/>
+
+  <!-- Sofa cushions on seat -->
+  <ellipse cx="650" cy="375" rx="100" ry="18" fill="#e0d5c5"/>
+  <ellipse cx="960" cy="375" rx="120" ry="18" fill="#e0d5c5"/>
+  <ellipse cx="1270" cy="375" rx="100" ry="18" fill="#e0d5c5"/>
+
+  <!-- Sofa back cushions -->
+  <ellipse cx="680" cy="310" rx="80" ry="25" fill="#e5dcd0"/>
+  <ellipse cx="960" cy="308" rx="100" ry="27" fill="#e5dcd0"/>
+  <ellipse cx="1240" cy="310" rx="80" ry="25" fill="#e5dcd0"/>
+
+  <!-- Sofa arms -->
+  <rect x="510" y="320" width="40" height="100" fill="#d5c8b8" rx="10"/>
+  <rect x="1370" y="320" width="40" height="100" fill="#d5c8b8" rx="10"/>
+
+  <!-- Sofa legs -->
+  <rect x="530" y="415" width="15" height="25" fill="#4a3f2e" rx="3"/>
+  <rect x="690" y="415" width="15" height="25" fill="#4a3f2e" rx="3"/>
+  <rect x="1215" y="415" width="15" height="25" fill="#4a3f2e" rx="3"/>
+  <rect x="1375" y="415" width="15" height="25" fill="#4a3f2e" rx="3"/>
+
+  <!-- Throw pillows on sofa -->
+  <!-- Pillow 1 - left -->
+  <ellipse cx="580" cy="340" rx="30" ry="22" fill="#c9b896" transform="rotate(-8, 580, 340)"/>
+  <ellipse cx="580" cy="338" rx="28" ry="20" fill="#d4c8a8" transform="rotate(-8, 580, 338)"/>
+  <!-- Pillow 2 - center-left -->
+  <ellipse cx="780" cy="335" rx="28" ry="20" fill="#b8a882" transform="rotate(5, 780, 335)"/>
+  <ellipse cx="780" cy="333" rx="26" ry="18" fill="#c8bda0" transform="rotate(5, 780, 333)"/>
+  <!-- Pillow 3 - center-right -->
+  <ellipse cx="1140" cy="335" rx="28" ry="20" fill="#b8a882" transform="rotate(-4, 1140, 335)"/>
+  <ellipse cx="1140" cy="333" rx="26" ry="18" fill="#c8bda0" transform="rotate(-4, 1140, 333)"/>
+  <!-- Pillow 4 - right -->
+  <ellipse cx="1340" cy="340" rx="30" ry="22" fill="#c9b896" transform="rotate(7, 1340, 340)"/>
+  <ellipse cx="1340" cy="338" rx="28" ry="20" fill="#d4c8a8" transform="rotate(7, 1340, 338)"/>
+
+  <!-- === COFFEE TABLE === -->
+  <!-- Table top -->
+  <ellipse cx="960" cy="455" rx="200" ry="30" fill="#7a6a50"/>
+  <ellipse cx="960" cy="453" rx="200" ry="30" fill="#8a7a60"/>
+  <!-- Table legs (visible) -->
+  <rect x="800" y="460" width="8" height="40" fill="#5a4a38"/>
+  <rect x="1112" y="460" width="8" height="40" fill="#5a4a38"/>
+
+  <!-- Items on coffee table -->
+  <!-- Vase with plant -->
+  <rect x="920" y="420" width="20" height="35" fill="#8a9a8a" rx="3"/>
+  <ellipse cx="930" cy="418" rx="12" ry="6" fill="#7a8a7a"/>
+  <!-- Plant leaves -->
+  <g fill="#6b8a5a">
+    <ellipse cx="925" cy="410" rx="8" ry="12" transform="rotate(-15, 925, 410)"/>
+    <ellipse cx="935" cy="408" rx="7" ry="11" transform="rotate(10, 935, 408)"/>
+    <ellipse cx="930" cy="405" rx="6" ry="10"/>
+  </g>
+
+  <!-- Small book -->
+  <rect x="990" y="440" width="45" height="8" fill="#8B1A1A" rx="1" transform="rotate(-3, 1012, 444)"/>
+  <rect x="992" y="434" width="42" height="8" fill="#c9a84c" rx="1" transform="rotate(-3, 1013, 438)"/>
+
+  <!-- === PLANTS (decorative) === -->
+  <!-- Left tall plant -->
+  <rect x="135" y="350" width="28" height="70" fill="#7a8a6a" rx="5"/>
+  <ellipse cx="149" cy="348" rx="20" ry="8" fill="#6b7a5a"/>
+  <g fill="#5a7048">
+    <ellipse cx="138" cy="320" rx="22" ry="28" />
+    <ellipse cx="158" cy="325" rx="18" ry="24"/>
+    <ellipse cx="148" cy="310" rx="20" ry="25"/>
+    <ellipse cx="130" cy="335" rx="16" ry="20"/>
+    <ellipse cx="165" cy="340" rx="14" ry="18"/>
+  </g>
+  <g fill="#6b8a5a">
+    <ellipse cx="140" cy="315" rx="18" ry="22"/>
+    <ellipse cx="156" cy="320" rx="15" ry="20"/>
+    <ellipse cx="148" cy="305" rx="16" ry="20"/>
+  </g>
+
+  <!-- Right tall plant -->
+  <rect x="1757" y="350" width="28" height="70" fill="#7a8a6a" rx="5"/>
+  <ellipse cx="1771" cy="348" rx="20" ry="8" fill="#6b7a5a"/>
+  <g fill="#5a7048">
+    <ellipse cx="1760" cy="320" rx="22" ry="28"/>
+    <ellipse cx="1780" cy="325" rx="18" ry="24"/>
+    <ellipse cx="1770" cy="310" rx="20" ry="25"/>
+    <ellipse cx="1752" cy="335" rx="16" ry="20"/>
+    <ellipse cx="1787" cy="340" rx="14" ry="18"/>
+  </g>
+  <g fill="#6b8a5a">
+    <ellipse cx="1762" cy="315" rx="18" ry="22"/>
+    <ellipse cx="1778" cy="320" rx="15" ry="20"/>
+    <ellipse cx="1770" cy="305" rx="16" ry="20"/>
+  </g>
+
+  <!-- === PICTURE FRAME (left wall) === -->
+  <rect x="50" y="150" width="100" height="120" fill="#6b5a42" rx="2"/>
+  <rect x="55" y="155" width="90" height="110" fill="#c9b99a"/>
+  <!-- Abstract painting inside -->
+  <rect x="55" y="155" width="90" height="110" fill="#b8a485"/>
+  <ellipse cx="100" cy="200" rx="25" ry="20" fill="#8a7a60" opacity="0.5"/>
+  <ellipse cx="85" cy="220" rx="18" ry="15" fill="#a89070" opacity="0.4"/>
+  <ellipse cx="115" cy="230" rx="15" ry="12" fill="#c9b99a" opacity="0.5"/>
+
+  <!-- === DARK OVERLAY (for text readability) === -->
+  <rect width="1920" height="600" fill="url(#overlayGrad)" opacity="0.7"/>
+
+  <!-- === SUBTLE VIGNETTE === -->
+  <rect width="1920" height="600" fill="url(#overlayGrad)" opacity="0.15"/>
+</svg>
